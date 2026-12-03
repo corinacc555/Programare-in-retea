@@ -1,0 +1,5 @@
+__pycache__/
+# generate din ../Grpc/broker.proto cu grpc_tools.protoc (vezi README)
+broker_pb2.py
+broker_pb2_grpc.py
+broker_pb2.pyi
