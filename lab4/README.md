@@ -44,6 +44,10 @@ The parameters are the same in both parts:
 | publisher | `<broker address> <topic> <name> [token]` |
 | subscriber | `<broker address> <topic>` |
 
+Both brokers use the same `data` folder, so the ids go on from one part to the other. Run only one
+broker at a time from the same folder. Each broker also keeps the messages in memory, so two brokers
+running together would hand out the same ids.
+
 The publisher publishes every line that you type, and `/topics` lists the topics and their sizes.
 The subscriber prints every new message of its topic, for example `[grades] teacher: Lab 3 grades are online`.
 If the broker stops, the subscriber tries again every 3 s.
@@ -157,3 +161,4 @@ The token goes in the metadata `authorization: Bearer <token>`. Errors: `Invalid
 | `Grpc/Broker/BrokerService.cs` | the three gRPC calls |
 | `Grpc/Broker/GrpcSubscriber.cs` | an open gRPC stream that receives messages |
 | `Grpc/Publisher`, `Grpc/Subscriber` | the gRPC clients |
+| `python/` | the same publisher and subscriber in Python, for HTTP and gRPC (see `python/README.md`) |
