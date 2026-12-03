@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Grpc/" />
+  <Folder Name="/Grpc/Broker/">
+    <Project Path="Grpc/Broker/GrpcBroker.csproj" />
+  </Folder>
+  <Folder Name="/Grpc/Publisher/">
+    <Project Path="Grpc/Publisher/GrpcPublisher.csproj" />
+  </Folder>
+  <Folder Name="/Grpc/Subscriber/">
+    <Project Path="Grpc/Subscriber/GrpcSubscriber.csproj" />
+  </Folder>
+  <Folder Name="/Http/" />
+  <Folder Name="/Http/Broker/">
+    <Project Path="Http/Broker/HttpBroker.csproj" />
+  </Folder>
+  <Folder Name="/Http/Publisher/">
+    <Project Path="Http/Publisher/HttpPublisher.csproj" />
+  </Folder>
+  <Folder Name="/Http/Subscriber/">
+    <Project Path="Http/Subscriber/HttpSubscriber.csproj" />
+  </Folder>
+</Solution>
