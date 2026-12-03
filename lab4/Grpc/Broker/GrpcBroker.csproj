@@ -5,6 +5,9 @@
     <RollForward>Major</RollForward>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    <!-- Sdk.Web porneste implicit din folderul proiectului; vrem folderul din care rulam (lab4),
+         ca brokerul gRPC sa foloseasca acelasi tokens.txt si acelasi folder data ca brokerul HTTP -->
+    <RunWorkingDirectory>$(MSBuildStartupDirectory)</RunWorkingDirectory>
   </PropertyGroup>
 
   <ItemGroup>
