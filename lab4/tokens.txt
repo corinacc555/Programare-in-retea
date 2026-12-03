@@ -1,0 +1,5 @@
+# Cine are voie sa publice (Task 3). O linie pentru fiecare token:
+# <token>       <publisher>  <topicuri, separate prin virgula; * = toate>
+t-teacher       teacher      grades,news
+t-ana           Ana          news
+t-admin         admin        *
